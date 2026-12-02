@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #11110f;
+  --foreground: #e8e3d8;
 }
 
 @theme inline {
@@ -12,15 +12,242 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Contenido de los capítulos */
+
+.contenido-capitulo {
+  max-width: 760px;
+  margin: 64px auto 0;
+  color: #d4cfc4;
+  font-size: 17px;
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+  width: calc(100% - 40px);
+}
+
+/* Párrafos */
+
+.contenido-capitulo p {
+  margin-bottom: 22px;
+}
+
+/* Títulos principales de cada sección */
+
+.contenido-capitulo h2 {
+  margin-top: 64px;
+  margin-bottom: 24px;
+  color: #e8e3d8;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+/* Subtítulos */
+
+.contenido-capitulo h3 {
+  margin-top: 40px;
+  margin-bottom: 18px;
+  color: #c5b89d;
+  font-size: 21px;
+  font-weight: 400;
+}
+
+/* Texto destacado */
+
+.contenido-capitulo strong {
+  color: #e8e3d8;
+  font-weight: 600;
+}
+
+/* Citas y reflexiones */
+
+.contenido-capitulo blockquote {
+  margin: 48px 0;
+  padding: 24px 30px;
+  border-left: 3px solid #a69b80;
+  border-radius: 4px;
+  background: #1b1a16;
+  color: #d5c7aa;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+/* Listas */
+
+.contenido-capitulo ul,
+.contenido-capitulo ol {
+  margin: 24px 0 32px;
+  padding-left: 28px;
+}
+
+.contenido-capitulo li {
+  margin-bottom: 12px;
+  padding-left: 6px;
+}
+
+/* Separadores */
+
+.contenido-capitulo hr {
+  margin: 48px 0;
+  border-color: #3b382f;
+}
+
+/* Ejercicios de reflexión */
+
+.ejercicio-capitulo {
+  margin: 72px 0;
+  padding: 36px;
+  border: 1px solid #484234;
+  border-radius: 10px;
+  background: #191914;
+  position: relative;
+}
+
+/* Encabezado del ejercicio */
+
+.ejercicio-capitulo::before {
+  content: "EJERCICIO DE REFLEXIÓN";
+  display: block;
+  margin-bottom: 28px;
+  color: #a69b80;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+/* Título principal */
+
+.ejercicio-capitulo h2 {
+  margin-top: 0;
+  color: #dcd8e8;
+  font-size: 25px;
+}
+
+/* Subtítulos */
+
+.ejercicio-capitulo h3 {
+  color: #c5b89d;
+  font-size: 20px;
+}
+
+/* Párrafos */
+
+.ejercicio-capitulo p {
+  color: #d4cfc4;
+}
+
+/* Listas */
+
+.ejercicio-capitulo ul,
+.ejercicio-capitulo ol {
+  padding-left: 28px;
+}
+
+/* Citas */
+
+.ejercicio-capitulo blockquote {
+  border-left-color: #a69b80;
+  background: #242219;
+}
+
+/* =================================
+   IDENTIDAD VISUAL: DISCIPLINA PERSONAL
+================================= */
+
+.lectura-disciplina .contenido-capitulo {
+  color: #d4cfc4;
+  font-size: 17px;
+  line-height: 1.95;
+  letter-spacing: 0.005em;
+}
+
+/* Secciones principales */
+
+.lectura-disciplina .contenido-capitulo h2 {
+  margin-top: 76px;
+  margin-bottom: 30px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #3b382f;
+  color: #e8e3d8;
+  font-size: 29px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Desafíos diarios y subtítulos */
+
+.lectura-disciplina .contenido-capitulo h3 {
+  margin-top: 48px;
+  margin-bottom: 22px;
+  padding-left: 16px;
+  border-left: 2px solid #a69b80;
+  color: #c5b89d;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Párrafos */
+
+.lectura-disciplina .contenido-capitulo p {
+  margin-bottom: 25px;
+}
+
+/* Palabras importantes */
+
+.lectura-disciplina .contenido-capitulo strong {
+  color: #e8e3d8;
+  font-weight: 600;
+}
+
+/* Frases en cursiva */
+
+.lectura-disciplina .contenido-capitulo em {
+  color: #c5b89d;
+}
+
+/* Listas */
+
+.lectura-disciplina .contenido-capitulo ul,
+.lectura-disciplina .contenido-capitulo ol {
+  margin-top: 28px;
+  margin-bottom: 36px;
+  padding-left: 30px;
+}
+
+.lectura-disciplina .contenido-capitulo li {
+  margin-bottom: 16px;
+  padding-left: 5px;
+}
+
+/* Separadores */
+
+.lectura-disciplina .contenido-capitulo hr {
+  margin: 60px 0;
+  border-color: #3b382f;
+}
+
+/* Adaptación para teléfonos */
+
+@media (max-width: 640px) {
+  .lectura-disciplina .contenido-capitulo {
+    font-size: 16px;
+    line-height: 1.85;
+  }
+
+  .lectura-disciplina .contenido-capitulo h2 {
+    margin-top: 58px;
+    font-size: 25px;
+  }
+
+  .lectura-disciplina .contenido-capitulo h3 {
+    margin-top: 38px;
+    font-size: 19px;
+  }
 }
