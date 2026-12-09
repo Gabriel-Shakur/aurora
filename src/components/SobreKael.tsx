@@ -21,9 +21,10 @@ export default function SobreKael() {
           </p>
 
           <p className="mt-6 text-base leading-8 text-[#aaa69d]">
-            No buscamos caminos fáciles ni resultados inmediatos. Buscamos
-            ayudarte a construir una vida con mayor claridad, propósito y
-            fortaleza.
+            Nuestras guías están creadas para ayudarte a reflexionar, enfrentar
+            aquello que te detiene y convertir tus intenciones en acciones. No
+            esperes a que el tiempo te recuerde todo lo que pudiste haber
+            cambiado. Comienza hoy.
           </p>
         </div>
 
